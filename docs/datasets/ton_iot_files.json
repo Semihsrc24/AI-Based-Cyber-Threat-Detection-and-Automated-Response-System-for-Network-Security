@@ -1,0 +1,144 @@
+[
+  {
+    "file": "Train_Test_IoT_Fridge.csv",
+    "bytes": 1678744,
+    "sha256": "56377a00b97204ea65f8912eadea9e626fe05d091f975f5be64c94c85efe3149",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Fridge.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 39944
+  },
+  {
+    "file": "Train_Test_IoT_GPS_Tracker.csv",
+    "bytes": 2122967,
+    "sha256": "71c6cc302b14822aea699cf41a02dad36089ea59b87a28000b38a44b2d23cb9b",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_GPS_Tracker.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 38960
+  },
+  {
+    "file": "Train_Test_IoT_Garage_Door.csv",
+    "bytes": 1739414,
+    "sha256": "44b2d63f233ed239d604815f53e2b2ba6ec2b9bc604a9f6fbed6b98d55e53188",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Garage_Door.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 39587
+  },
+  {
+    "file": "Train_Test_IoT_Modbus.csv",
+    "bytes": 1694191,
+    "sha256": "78345a857244e671b0c255ca65aac619049632448fc5aa736f1cea255f308cbb",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Modbus.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 31106
+  },
+  {
+    "file": "Train_Test_IoT_Motion_Light.csv",
+    "bytes": 1469248,
+    "sha256": "e0e145ff3d8145d4ad713380a291248dba74e75a70bd75525719ffaaaf2f5242",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Motion_Light.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 39488
+  },
+  {
+    "file": "Train_Test_IoT_Thermostat.csv",
+    "bytes": 1464768,
+    "sha256": "b475654a43ec885fd8c3409d9e85b7902ecc3ad47440948466f4fe3559fd1f6d",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Thermostat.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 32774
+  },
+  {
+    "file": "Train_Test_IoT_Weather.csv",
+    "bytes": 2587701,
+    "sha256": "10c49fe8a6eae98db688e277e96218c9a9bf587cc5aee5962833470366dafdba",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_IoT_Weather.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 39260
+  },
+  {
+    "file": "Train_Test_Linux_process.csv",
+    "bytes": 4900281,
+    "sha256": "63a878f944bea1d3347da7335833738d3e616fe3db41157330d3bb0dc3f23f7e",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_Linux_process.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 90112
+  },
+  {
+    "file": "Train_Test_Windows_10.csv",
+    "bytes": 21769739,
+    "sha256": "85f0827697ef5b0faf76a8b41371e95fd5e6ea3950d19ea35a9d7f35042703a8",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_Windows_10.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 21104
+  },
+  {
+    "file": "Train_Test_Windows_7.csv",
+    "bytes": 14070171,
+    "sha256": "5ed0c685148449bb493dd4196a35fcf0d1dc82d0a50b66da84a34114be36ef1d",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_Test_Windows_7.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 15980
+  },
+  {
+    "file": "Train_test_linux_disk.csv",
+    "bytes": 2987385,
+    "sha256": "6116cd5d3a7c7bf1926a55fadd6a447255be29895b88da17bfdcb0431f5fea2f",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_test_linux_disk.csv",
+    "target_columns": [
+      "type"
+    ],
+    "rows": 90112
+  },
+  {
+    "file": "Train_test_linux_memory.csv",
+    "bytes": 3530080,
+    "sha256": "cfa9b8f32e4a1ba0974dcdd1f561ba60e0071344a59215d9479eaa640626dc31",
+    "url": "https://huggingface.co/datasets/SilverDragon9/UNSW_TON-IoT_Train_Test_OS_Datasets/resolve/2ed1a24c9b0d93b2030162fef4e8e90f271ef69c/Train_test_linux_memory.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 70112
+  },
+  {
+    "file": "train_test_network.csv",
+    "bytes": 29902775,
+    "sha256": "26ddc513552de36de6428b2e578efaed2b57504c716dfba847cc0109a64e1974",
+    "url": "https://huggingface.co/datasets/codymlewis/TON_IoT_network/resolve/b953d9388d2db3bc392ea7150476e4f219a2a1cb/train_test_network.csv",
+    "target_columns": [
+      "label",
+      "type"
+    ],
+    "rows": 211043
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 352368373,
+    "sha256": "d96f38e7496aba83475031e6fb8c6fdf1abf6aa1b71325a917798f3c7de93de1",
+    "aws_etag": "2cef2d9c87fc74df84d7424f6949f1b3-22",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 333723605,
+    "sha256": "1a4919faa0c49c7af97230b0c2d076eba23ee6dd81103a3801d51ac316355d8b",
+    "aws_etag": "e68ef27c09c98ba91fe3c6b1108a18b9-20",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 382840456,
+    "sha256": "d0a7f5059d9823b6e9b392b759e306481a3502d190dea7a1b5502ae079ea069b",
+    "aws_etag": "472d63fb3c1285ce2f1e25617ba8cba5-23",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 4054925350,
+    "sha256": "7287a4d7740a1dddbf330ceb2beb6a4889d33ba63674558a68b5eb50d16711df",
+    "aws_etag": "49075d3ee07bcd47e1aae3f059953799-242",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 107842858,
+    "sha256": "b0534c5d7d8b41e03df71c6966c995d116a8ed28e61f377c8b14cdf5d28f4edf",
+    "aws_etag": "5889e4b7e0a421070747a2441a2772d7-7",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 375945899,
+    "sha256": "fa2947a8256d81ee9103ae16139d62d0e17aa23e696ee80d9e76fb51c01c9c4b",
+    "aws_etag": "eb1dc2ec76efe09c8995f28bfa4c8656-23",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 382636202,
+    "sha256": "da33c927018274f9d49b145baa00e4ce0526c25b3b890b34c489e247b5e24544",
+    "aws_etag": "2bfbfdc038eb59f60bb725d9f3ede5d7-23",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 358223333,
+    "sha256": "acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147",
+    "aws_etag": "46c0f45f8e6fe1edf1f08487448c102f-22",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 328893673,
+    "sha256": "a5f4a1c2689e0aa6566c03a58466de9c407c0be0cbd3cc69306544026611be04",
+    "aws_etag": "3a1d6b804ba9f6a3085973c2fa425883-20",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  },
+  {
+    "file": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+    "bytes": 209249758,
+    "sha256": "f15e2a12304446058a0186c8ad67de2bd15735a9ba5c70c9a1f4c4242ab06771",
+    "aws_etag": "af10d2362a17be6331cfc6d1ce2474f2-13",
+    "url": "https://cse-cic-ids2018.s3.amazonaws.com/Processed%20Traffic%20Data%20for%20ML%20Algorithms/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+    "archive_url": "https://www.kaggle.com/api/v1/datasets/download/solarmainframe/ids-intrusion-csv"
+  }
+]

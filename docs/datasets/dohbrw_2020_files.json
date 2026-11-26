@@ -1,0 +1,47 @@
+[
+  {
+    "file": "benign-chrome.csv",
+    "bytes": 265856801,
+    "sha256": "ae9bc79d0bbccc4c4a9109d8905a7454fdb6adc3348f65fd3e25356d545d4567",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/peterfriedrich1/dns-test-traffic-dohbrw2020",
+    "target_columns": [],
+    "archive_member": "benign-csvs/benign-chrome.csv",
+    "capture_label": "benign_browsing"
+  },
+  {
+    "file": "benign-firefox.csv",
+    "bytes": 215605432,
+    "sha256": "97d5b0f18ceeb86dab55830509d9957f08916db0942057fd9f605e7116764022",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/peterfriedrich1/dns-test-traffic-dohbrw2020",
+    "target_columns": [],
+    "archive_member": "benign-csvs/benign-firefox.csv",
+    "capture_label": "benign_browsing"
+  },
+  {
+    "file": "mal-dns2tcp.csv",
+    "bytes": 102462664,
+    "sha256": "a8feaffca8b45bdbb43d3e0a69ec6a4a69bc90e7291e56a158284d21847eef7b",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/peterfriedrich1/dns-test-traffic-dohbrw2020",
+    "target_columns": [],
+    "archive_member": "malic-csvs/mal-dns2tcp.csv",
+    "capture_label": "doh_tunneling"
+  },
+  {
+    "file": "mal-dnscat2.csv",
+    "bytes": 22450979,
+    "sha256": "0c70899b08b31e1d1f8c89ff061124dc23becbbcbbceb986d025c4cdd099e943",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/peterfriedrich1/dns-test-traffic-dohbrw2020",
+    "target_columns": [],
+    "archive_member": "malic-csvs/mal-dnscat2.csv",
+    "capture_label": "doh_tunneling"
+  },
+  {
+    "file": "mal-iodine.csv",
+    "bytes": 29149735,
+    "sha256": "69a45aae3da00ae3705a7df489ca11647a1c2f266ecced1f17cb38d51eb92a24",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/peterfriedrich1/dns-test-traffic-dohbrw2020",
+    "target_columns": [],
+    "archive_member": "malic-csvs/mal-iodine.csv",
+    "capture_label": "doh_tunneling"
+  }
+]

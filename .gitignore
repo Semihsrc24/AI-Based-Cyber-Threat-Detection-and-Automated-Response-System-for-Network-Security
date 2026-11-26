@@ -1,0 +1,48 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Notebook output caches
+.ipynb_checkpoints/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Large datasets, model binaries, runtime logs and experiment artifacts
+/data/**/*
+/models/**/*
+/logs/**/*
+/experiments/results/**/*
+!/data/**/
+!/models/**/
+!/logs/**/
+!/experiments/results/**/
+!/data/**/.gitkeep
+!/models/**/.gitkeep
+!/logs/**/.gitkeep
+!/experiments/results/**/.gitkeep
+!/data/**/README.md
+!/models/**/README.md
+!/logs/**/README.md
+!/experiments/results/**/README.md
+
+# Operating-system temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp

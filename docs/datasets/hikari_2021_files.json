@@ -1,0 +1,13 @@
+[
+  {
+    "file": "ALLFLOWMETER_HIKARI2021.csv",
+    "bytes": 302425555,
+    "sha256": "fddcf2a9fe496ed5a2306df4586f7029e2d4150b0fe7ad70337d5d63e61c645f",
+    "url": "https://zenodo.org/records/5199540/files/ALLFLOWMETER_HIKARI2021.csv.zip?download=1",
+    "target_columns": [
+      "label",
+      "traffic_category"
+    ],
+    "archive_member": "ALLFLOWMETER_HIKARI2021.csv"
+  }
+]

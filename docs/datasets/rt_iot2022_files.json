@@ -1,0 +1,9 @@
+[
+  {
+    "dataset": "rt_iot2022",
+    "file": "rt_iot2022.csv",
+    "bytes": 43441554,
+    "sha256": "289632f1b01a317e86a3cce5e276246ad64e1e6ac03ffd3b16202b9d016d7d90",
+    "url": "https://archive.ics.uci.edu/static/public/942/data.csv"
+  }
+]

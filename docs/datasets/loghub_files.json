@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "loghub",
+    "file": "Linux_2k.log_structured.csv",
+    "bytes": 327804,
+    "sha256": "7c86d7b0ecb961a25f00d9475a154df97613b9974f31ce142a146caa2017c71e",
+    "url": "https://raw.githubusercontent.com/logpai/loghub/master/Linux/Linux_2k.log_structured.csv"
+  },
+  {
+    "dataset": "loghub",
+    "file": "OpenSSH_2k.log_structured.csv",
+    "bytes": 357677,
+    "sha256": "c0996a11545f4b94b435993760afa441a9e373f7bfc9e787afdb8e62f65acb4f",
+    "url": "https://raw.githubusercontent.com/logpai/loghub/master/OpenSSH/OpenSSH_2k.log_structured.csv"
+  },
+  {
+    "dataset": "loghub",
+    "file": "Windows_2k.log_structured.csv",
+    "bytes": 404249,
+    "sha256": "caa98dd6c1291ba0470d5c171df8514616b35669d724652bd7aa973df0dee881",
+    "url": "https://raw.githubusercontent.com/logpai/loghub/master/Windows/Windows_2k.log_structured.csv"
+  }
+]

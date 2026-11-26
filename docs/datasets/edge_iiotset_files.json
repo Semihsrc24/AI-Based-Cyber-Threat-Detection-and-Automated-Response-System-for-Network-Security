@@ -1,0 +1,23 @@
+[
+  {
+    "file": "DNN-EdgeIIoT-dataset.csv",
+    "bytes": 1217413981,
+    "sha256": "1d3ef6c7cc22784a528a117f1158f5cad750273679437e18a39c360ee6b79fd7",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/mohamedamineferrag/edgeiiotset-cyber-security-dataset-of-iot-iiot/Edge-IIoTset%20dataset%2FSelected%20dataset%20for%20ML%20and%20DL%2FDNN-EdgeIIoT-dataset.csv",
+    "target_columns": [
+      "attack_label",
+      "attack_type"
+    ],
+    "archive_member": "DNN-EdgeIIoT-dataset.csv"
+  },
+  {
+    "file": "ML-EdgeIIoT-dataset.csv",
+    "bytes": 82184390,
+    "sha256": "53101fad091af20bee815860962a5016b802ee45d456a141042f6183094c3c1a",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/mohamedamineferrag/edgeiiotset-cyber-security-dataset-of-iot-iiot/Edge-IIoTset%20dataset%2FSelected%20dataset%20for%20ML%20and%20DL%2FML-EdgeIIoT-dataset.csv",
+    "target_columns": [
+      "attack_label",
+      "attack_type"
+    ]
+  }
+]

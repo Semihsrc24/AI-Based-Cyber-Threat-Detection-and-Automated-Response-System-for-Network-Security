@@ -1,0 +1,22 @@
+[
+  {
+    "file": "test.csv",
+    "bytes": 9487169,
+    "sha256": "be5c07210356e951abc484646b5565ceca30253cc9d9050b75a343765bfc2e0e",
+    "url": "https://huggingface.co/datasets/RonaldoMPF/CIC-DDoS2019-15C/resolve/0d907fcae4839bd9099862847ff1bfd0a30c3a8a/test.csv",
+    "target_columns": [
+      "label"
+    ],
+    "rows": 120000
+  },
+  {
+    "file": "train.csv",
+    "bytes": 37965788,
+    "sha256": "18d983dd6c168f4e7d4f55aea079d3cd231d88bf62f6fd272c6c2f30f8badd2c",
+    "url": "https://huggingface.co/datasets/RonaldoMPF/CIC-DDoS2019-15C/resolve/0d907fcae4839bd9099862847ff1bfd0a30c3a8a/train.csv",
+    "target_columns": [
+      "label"
+    ],
+    "rows": 480000
+  }
+]
