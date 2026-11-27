@@ -1,8 +1,7 @@
 # AI-Based Cyber Threat Detection and Automated Response System for Network Security
 
-This capstone project covers network and system telemetry ingestion, threat detection, risk assessment, a security event dashboard, and controlled defensive responses. The repository contains the project scaffold and dependency list for the first data exploration and modeling steps.
+This  project covers network and system telemetry ingestion, threat detection, risk assessment, a security event dashboard, and controlled defensive responses. The repository contains the project scaffold and dependency list for the first data exploration and modeling steps.
 
-Use English for file and directory names, code identifiers, comments, documentation, configuration descriptions, and interface text. Directory names use lowercase letters and underscores where needed. Empty directories contain `.gitkeep` files so Git can preserve them.
 
 ## Local setup
 
