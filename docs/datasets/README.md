@@ -2,6 +2,8 @@
 
 The datasets are stored under `data/raw/`. Each JSON manifest in this directory records local file names, byte counts, SHA-256 hashes and source URLs. The CSV files stay on the local machine and are excluded from Git.
 
+The [exploratory data analysis and preparation report](eda.md) summarizes the file checks, repairs, and cleaned training inputs.
+
 | Directory | Collection and intended use | Target or event field |
 | --- | --- | --- |
 | `cic_ids2017/` | Eight CICFlowMeter tables from the five-day network capture. Start with the Tuesday file to inspect normal and intrusion traffic together. [UNB](https://www.unb.ca/cic/datasets/ids-2017.html) · [Download mirror](https://huggingface.co/datasets/c01dsnap/CIC-IDS2017) | `Label` after stripping header whitespace |

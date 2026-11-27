@@ -1,0 +1,244 @@
+{
+  "cic_ids2017": [
+    {
+      "source": "data/raw/cic_ids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/friday_workinghours_afternoon_ddos_clean.csv.gz",
+      "input_rows": 225745,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 34,
+      "rows_with_missing_values": 4,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 2629,
+      "output_rows": 223082,
+      "class_counts": {
+        "DDoS": 128014,
+        "BENIGN": 95068
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/friday_workinghours_afternoon_portscan_clean.csv.gz",
+      "input_rows": 286467,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 371,
+      "rows_with_missing_values": 15,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 72319,
+      "output_rows": 213777,
+      "class_counts": {
+        "BENIGN": 123083,
+        "PortScan": 90694
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/friday_workinghours_morning_clean.csv.gz",
+      "input_rows": 191033,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 122,
+      "rows_with_missing_values": 28,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 6867,
+      "output_rows": 184044,
+      "class_counts": {
+        "BENIGN": 182096,
+        "Bot": 1948
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Monday-WorkingHours.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/monday_workinghours_clean.csv.gz",
+      "input_rows": 529918,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 437,
+      "rows_with_missing_values": 64,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 26831,
+      "output_rows": 502650,
+      "class_counts": {
+        "BENIGN": 502650
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/thursday_workinghours_afternoon_infilteration_clean.csv.gz",
+      "input_rows": 288602,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 207,
+      "rows_with_missing_values": 18,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 35605,
+      "output_rows": 252790,
+      "class_counts": {
+        "BENIGN": 252754,
+        "Infiltration": 36
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/thursday_workinghours_morning_webattacks_clean.csv.gz",
+      "input_rows": 170366,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 135,
+      "rows_with_missing_values": 20,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 2180,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 6052,
+      "output_rows": 164179,
+      "class_counts": {
+        "BENIGN": 162036,
+        "Web Attack - Brute Force": 1470,
+        "Web Attack - XSS": 652,
+        "Web Attack - Sql Injection": 21
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/tuesday_clean.csv.gz",
+      "input_rows": 445909,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 264,
+      "rows_with_missing_values": 201,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 0,
+      "duplicate_rows_removed": 24019,
+      "output_rows": 421626,
+      "class_counts": {
+        "BENIGN": 412476,
+        "FTP-Patator": 5931,
+        "SSH-Patator": 3219
+      }
+    },
+    {
+      "source": "data/raw/cic_ids2017/Wednesday-workingHours.pcap_ISCX.csv",
+      "output": "data/processed/cic_ids2017/wednesday_workinghours_clean.csv.gz",
+      "input_rows": 692703,
+      "removed_columns": [
+        "Fwd Header Length.1"
+      ],
+      "rows_with_infinity": 1297,
+      "rows_with_missing_values": 1008,
+      "invalid_label_rows": 0,
+      "web_labels_normalized": 0,
+      "conflicting_target_rows_removed": 739,
+      "duplicate_rows_removed": 80269,
+      "output_rows": 610398,
+      "class_counts": {
+        "BENIGN": 416689,
+        "DoS Hulk": 172800,
+        "DoS GoldenEye": 10286,
+        "DoS slowloris": 5384,
+        "DoS Slowhttptest": 5228,
+        "Heartbleed": 11
+      }
+    }
+  ],
+  "unsw_nb15": {
+    "train_source": "data/raw/unsw_nb15/test.csv",
+    "test_source": "data/raw/unsw_nb15/train.csv",
+    "train_input_rows": 175341,
+    "test_input_rows": 82332,
+    "train_test_overlap_rows_removed": 10279,
+    "train_conflicting_target_rows_removed": 28292,
+    "train_duplicate_rows_removed": 38568,
+    "test_duplicate_rows_removed": 26387,
+    "test_rows_with_ambiguous_category": 2574,
+    "train_output": "data/processed/unsw_nb15/train_clean.csv.gz",
+    "test_output": "data/processed/unsw_nb15/test_clean.csv.gz",
+    "train_output_rows": 98202,
+    "test_output_rows": 55945,
+    "train_class_counts": {
+      "Normal": 51365,
+      "Exploits": 18409,
+      "Fuzzers": 14428,
+      "Reconnaissance": 5992,
+      "Generic": 3666,
+      "DoS": 2471,
+      "Shellcode": 1070,
+      "Analysis": 392,
+      "Backdoor": 293,
+      "Worms": 116
+    },
+    "test_class_counts": {
+      "Normal": 34206,
+      "Exploits": 7609,
+      "Fuzzers": 4838,
+      "Generic": 3657,
+      "Reconnaissance": 2703,
+      "DoS": 1718,
+      "Analysis": 446,
+      "Shellcode": 378,
+      "Backdoor": 346,
+      "Worms": 44
+    }
+  },
+  "cic_ddos2019_15c": {
+    "train_source": "data/raw/cic_ddos2019_15c/train.csv",
+    "test_source": "data/raw/cic_ddos2019_15c/test.csv",
+    "train_input_rows": 480000,
+    "test_input_rows": 120000,
+    "train_test_overlap_rows_removed": 306586,
+    "train_conflicting_target_rows_removed": 9578,
+    "train_duplicate_rows_removed": 13925,
+    "test_duplicate_rows_removed": 70221,
+    "test_rows_with_ambiguous_category": 3557,
+    "train_output": "data/processed/cic_ddos2019_15c/train_clean.csv.gz",
+    "test_output": "data/processed/cic_ddos2019_15c/test_clean.csv.gz",
+    "train_output_rows": 149911,
+    "test_output_rows": 49779,
+    "train_class_counts": {
+      "DrDoS_NTP": 37057,
+      "BENIGN": 32794,
+      "TFTP": 20697,
+      "DrDoS_UDP": 15027,
+      "DrDoS_SSDP": 14808,
+      "UDP-lag": 10053,
+      "DrDoS_MSSQL": 7332,
+      "Syn": 4291,
+      "DrDoS_SNMP": 3351,
+      "DrDoS_DNS": 2723,
+      "DrDoS_LDAP": 1383,
+      "DrDoS_NetBIOS": 395
+    },
+    "test_class_counts": {
+      "DrDoS_NTP": 9539,
+      "BENIGN": 9038,
+      "TFTP": 6348,
+      "DrDoS_UDP": 5534,
+      "DrDoS_SSDP": 5485,
+      "DrDoS_MSSQL": 4299,
+      "UDP-lag": 2899,
+      "DrDoS_SNMP": 2179,
+      "DrDoS_DNS": 1640,
+      "Syn": 1247,
+      "DrDoS_LDAP": 1128,
+      "DrDoS_NetBIOS": 443
+    }
+  }
+}

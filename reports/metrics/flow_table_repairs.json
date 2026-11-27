@@ -1,0 +1,615 @@
+[
+  {
+    "source": "data/raw/cse_cic_ids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 8100,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048574,
+    "rejected_rows": {
+      "repeated_header": 1
+    },
+    "nonfinite_cells_set_missing": 0,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11416,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 7948748,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 118906,
+    "removed_columns": [
+      "Flow ID",
+      "Src IP",
+      "Src Port",
+      "Dst IP"
+    ]
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 331100,
+    "rejected_rows": {
+      "repeated_header": 25
+    },
+    "nonfinite_cells_set_missing": 5838,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16054,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11220,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 7648,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 1048575,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 0,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cse_cic_ids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+    "output": "data/processed/cse_cic_ids2018/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv.gz",
+    "output_rows": 613071,
+    "rejected_rows": {
+      "repeated_header": 33
+    },
+    "nonfinite_cells_set_missing": 12338,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged01.csv",
+    "output": "data/processed/cic_iot2023/Merged01.csv.gz",
+    "output_rows": 712311,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 14,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged02.csv",
+    "output": "data/processed/cic_iot2023/Merged02.csv.gz",
+    "output_rows": 748585,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 13,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged03.csv",
+    "output": "data/processed/cic_iot2023/Merged03.csv.gz",
+    "output_rows": 697289,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged04.csv",
+    "output": "data/processed/cic_iot2023/Merged04.csv.gz",
+    "output_rows": 676620,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 23,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged05.csv",
+    "output": "data/processed/cic_iot2023/Merged05.csv.gz",
+    "output_rows": 744804,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 14,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged06.csv",
+    "output": "data/processed/cic_iot2023/Merged06.csv.gz",
+    "output_rows": 718229,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 12,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged07.csv",
+    "output": "data/processed/cic_iot2023/Merged07.csv.gz",
+    "output_rows": 702212,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged08.csv",
+    "output": "data/processed/cic_iot2023/Merged08.csv.gz",
+    "output_rows": 712220,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged09.csv",
+    "output": "data/processed/cic_iot2023/Merged09.csv.gz",
+    "output_rows": 678882,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged10.csv",
+    "output": "data/processed/cic_iot2023/Merged10.csv.gz",
+    "output_rows": 916190,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged11.csv",
+    "output": "data/processed/cic_iot2023/Merged11.csv.gz",
+    "output_rows": 909761,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged12.csv",
+    "output": "data/processed/cic_iot2023/Merged12.csv.gz",
+    "output_rows": 896941,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 19,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged13.csv",
+    "output": "data/processed/cic_iot2023/Merged13.csv.gz",
+    "output_rows": 709937,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 18,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged14.csv",
+    "output": "data/processed/cic_iot2023/Merged14.csv.gz",
+    "output_rows": 902920,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 20,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged15.csv",
+    "output": "data/processed/cic_iot2023/Merged15.csv.gz",
+    "output_rows": 718483,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged16.csv",
+    "output": "data/processed/cic_iot2023/Merged16.csv.gz",
+    "output_rows": 765369,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 19,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged17.csv",
+    "output": "data/processed/cic_iot2023/Merged17.csv.gz",
+    "output_rows": 731532,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 13,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged18.csv",
+    "output": "data/processed/cic_iot2023/Merged18.csv.gz",
+    "output_rows": 714063,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 23,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged19.csv",
+    "output": "data/processed/cic_iot2023/Merged19.csv.gz",
+    "output_rows": 701978,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged20.csv",
+    "output": "data/processed/cic_iot2023/Merged20.csv.gz",
+    "output_rows": 719927,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 21,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged21.csv",
+    "output": "data/processed/cic_iot2023/Merged21.csv.gz",
+    "output_rows": 692566,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 14,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged22.csv",
+    "output": "data/processed/cic_iot2023/Merged22.csv.gz",
+    "output_rows": 739382,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged23.csv",
+    "output": "data/processed/cic_iot2023/Merged23.csv.gz",
+    "output_rows": 688470,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged24.csv",
+    "output": "data/processed/cic_iot2023/Merged24.csv.gz",
+    "output_rows": 743201,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged25.csv",
+    "output": "data/processed/cic_iot2023/Merged25.csv.gz",
+    "output_rows": 700455,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged26.csv",
+    "output": "data/processed/cic_iot2023/Merged26.csv.gz",
+    "output_rows": 878940,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 23,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged27.csv",
+    "output": "data/processed/cic_iot2023/Merged27.csv.gz",
+    "output_rows": 720736,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 22,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged28.csv",
+    "output": "data/processed/cic_iot2023/Merged28.csv.gz",
+    "output_rows": 706379,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 13,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged29.csv",
+    "output": "data/processed/cic_iot2023/Merged29.csv.gz",
+    "output_rows": 717507,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 16,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged30.csv",
+    "output": "data/processed/cic_iot2023/Merged30.csv.gz",
+    "output_rows": 695672,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 13,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged31.csv",
+    "output": "data/processed/cic_iot2023/Merged31.csv.gz",
+    "output_rows": 682595,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 19,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged32.csv",
+    "output": "data/processed/cic_iot2023/Merged32.csv.gz",
+    "output_rows": 704067,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged33.csv",
+    "output": "data/processed/cic_iot2023/Merged33.csv.gz",
+    "output_rows": 793945,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 22,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged34.csv",
+    "output": "data/processed/cic_iot2023/Merged34.csv.gz",
+    "output_rows": 899094,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 21,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged35.csv",
+    "output": "data/processed/cic_iot2023/Merged35.csv.gz",
+    "output_rows": 920543,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged36.csv",
+    "output": "data/processed/cic_iot2023/Merged36.csv.gz",
+    "output_rows": 743302,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged37.csv",
+    "output": "data/processed/cic_iot2023/Merged37.csv.gz",
+    "output_rows": 688865,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged38.csv",
+    "output": "data/processed/cic_iot2023/Merged38.csv.gz",
+    "output_rows": 729577,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 9,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged39.csv",
+    "output": "data/processed/cic_iot2023/Merged39.csv.gz",
+    "output_rows": 677113,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 10,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged40.csv",
+    "output": "data/processed/cic_iot2023/Merged40.csv.gz",
+    "output_rows": 696694,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged41.csv",
+    "output": "data/processed/cic_iot2023/Merged41.csv.gz",
+    "output_rows": 712847,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged42.csv",
+    "output": "data/processed/cic_iot2023/Merged42.csv.gz",
+    "output_rows": 871729,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 22,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged43.csv",
+    "output": "data/processed/cic_iot2023/Merged43.csv.gz",
+    "output_rows": 692217,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 21,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged44.csv",
+    "output": "data/processed/cic_iot2023/Merged44.csv.gz",
+    "output_rows": 725936,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 19,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged45.csv",
+    "output": "data/processed/cic_iot2023/Merged45.csv.gz",
+    "output_rows": 673548,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged46.csv",
+    "output": "data/processed/cic_iot2023/Merged46.csv.gz",
+    "output_rows": 678327,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged47.csv",
+    "output": "data/processed/cic_iot2023/Merged47.csv.gz",
+    "output_rows": 657625,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 7,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged48.csv",
+    "output": "data/processed/cic_iot2023/Merged48.csv.gz",
+    "output_rows": 657629,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 20,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged49.csv",
+    "output": "data/processed/cic_iot2023/Merged49.csv.gz",
+    "output_rows": 642735,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged50.csv",
+    "output": "data/processed/cic_iot2023/Merged50.csv.gz",
+    "output_rows": 601084,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 8,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged51.csv",
+    "output": "data/processed/cic_iot2023/Merged51.csv.gz",
+    "output_rows": 214393,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 4,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged52.csv",
+    "output": "data/processed/cic_iot2023/Merged52.csv.gz",
+    "output_rows": 65723,
+    "rejected_rows": {
+      "wrong_column_count": 1
+    },
+    "nonfinite_cells_set_missing": 1,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged53.csv",
+    "output": "data/processed/cic_iot2023/Merged53.csv.gz",
+    "output_rows": 907087,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 22,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged54.csv",
+    "output": "data/processed/cic_iot2023/Merged54.csv.gz",
+    "output_rows": 727442,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 23,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged55.csv",
+    "output": "data/processed/cic_iot2023/Merged55.csv.gz",
+    "output_rows": 754784,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged56.csv",
+    "output": "data/processed/cic_iot2023/Merged56.csv.gz",
+    "output_rows": 743836,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 17,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged57.csv",
+    "output": "data/processed/cic_iot2023/Merged57.csv.gz",
+    "output_rows": 865303,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 23,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged58.csv",
+    "output": "data/processed/cic_iot2023/Merged58.csv.gz",
+    "output_rows": 709636,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 22,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged59.csv",
+    "output": "data/processed/cic_iot2023/Merged59.csv.gz",
+    "output_rows": 687179,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 8,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged60.csv",
+    "output": "data/processed/cic_iot2023/Merged60.csv.gz",
+    "output_rows": 691573,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 15,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged61.csv",
+    "output": "data/processed/cic_iot2023/Merged61.csv.gz",
+    "output_rows": 711577,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged62.csv",
+    "output": "data/processed/cic_iot2023/Merged62.csv.gz",
+    "output_rows": 701507,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 11,
+    "removed_columns": []
+  },
+  {
+    "source": "data/raw/cic_iot2023/Merged63.csv",
+    "output": "data/processed/cic_iot2023/Merged63.csv.gz",
+    "output_rows": 428161,
+    "rejected_rows": {},
+    "nonfinite_cells_set_missing": 10,
+    "removed_columns": []
+  }
+]
